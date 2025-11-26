@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A grand mosque interior with beautiful lighting",
+      "imageUrl": "https://images.unsplash.com/photo-1560740365-ba43f34cb52e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3NxdWUlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjQxMjc1MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosque interior"
+    },
+    {
+      "id": "kajian-1",
+      "description": "A person reading a holy book",
+      "imageUrl": "https://images.unsplash.com/photo-1573483883644-d0b4b55eb25d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWFkaW5nJTIwcXVyYW58ZW58MHx8fHwxNzY0MDc5NTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reading quran"
+    },
+    {
+      "id": "kajian-2",
+      "description": "A group of people listening to a lecture",
+      "imageUrl": "https://images.unsplash.com/photo-1758270704247-632bd4f7301e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWN0dXJlJTIwYXVkaWVuY2V8ZW58MHx8fHwxNzY0MTMzNzk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lecture audience"
+    },
+    {
+      "id": "kajian-3",
+      "description": "An ornate dome of a mosque",
+      "imageUrl": "https://images.unsplash.com/photo-1637531503341-2841e3604dd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3NxdWUlMjBkb21lfGVufDB8fHx8MTc2NDEyNTI4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosque dome"
+    },
+    {
+      "id": "kajian-4",
+      "description": "A person in deep prayer",
+      "imageUrl": "https://images.unsplash.com/photo-1644292364271-59f2b61a2323?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwcmF5aW5nfGVufDB8fHx8MTc2NDEzMzc5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person praying"
+    },
+    {
+      "id": "kajian-5",
+      "description": "Abstract Islamic geometric patterns",
+      "imageUrl": "https://images.unsplash.com/photo-1573765727997-e02883182ba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxpc2xhbWljJTIwcGF0dGVybnxlbnwwfHx8fDE3NjQxMzM3OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "islamic pattern"
+    },
+    {
+      "id": "kajian-6",
+      "description": "A silhouette of a mosque at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1695588032276-4cd82a44b61e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3NxdWUlMjBzdW5zZXR8ZW58MHx8fHwxNzY0MDk5NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosque sunset"
+    },
+    {
+      "id": "organization-1",
+      "description": "Portrait of a smiling man",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQwNDMwMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "organization-2",
+      "description": "Portrait of a woman with a headscarf",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDA3OTg1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "organization-3",
+      "description": "Portrait of an older man with a beard",
+      "imageUrl": "https://images.unsplash.com/photo-1517267667008-3b8018f4b4f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxlbGRlcmx5JTIwbWFufGVufDB8fHx8MTc2NDA4NjI4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elderly man"
+    },
+    {
+      "id": "organization-4",
+      "description": "Portrait of a young man",
+      "imageUrl": "https://images.unsplash.com/photo-1613419441661-6a5af1751d30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b3VuZyUyMG1hbnxlbnwwfHx8fDE3NjQxMTI3MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young man"
+    },
+    {
+      "id": "organization-5",
+      "description": "Portrait of a smiling woman",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY0MTEzOTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "organization-6",
+      "description": "Portrait of a man in traditional clothing",
+      "imageUrl": "https://images.unsplash.com/photo-1713446535265-890235b6a12d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMG1hbnxlbnwwfHx8fDE3NjQxMzM3OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traditional man"
+    }
+  ]
 }
